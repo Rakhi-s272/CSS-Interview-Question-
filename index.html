@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Question Day 1</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+    <h3>Difference between flex row and column ?</h3>
+    
+   <table border="3px" cellpadding="6px" cellspacing="6px">
+        <thead>
+            <tr>
+                <th>Sr.NO</th>
+                <th>Feature</th>
+                <th>Flex row</th>
+                <th>Flex column</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Main axis:</td>
+                <td>e main axis runs horizontally, along the inline direction</td>
+                <td>he main axis runs vertically, along the block direction</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Item Arrangement</td>
+                <td>Flex items are laid out side-by-side in a single row.</td>
+                <td>Flex items are stacked one on top of the other in a single column.</td>
+            </tr>
+            <td>3</td>
+            <td>Cross Axis</td>
+            <td>The cross axis runs vertically, perpendicular to the main axis</td>
+            <td> The cross axis runs horizontally, perpendicular to the main axis.</td>
+        </tbody>
+       </table><br>
+       <h3>Explain inline, internal, external stylesheet ? </h3>
+     <dl>
+        <dt>Inline</dt>
+        <dd>Inline CSS involves applying styles directly to a specific HTML element using the style attribute within the opening tag of that element. This method targets only the element it is applied to.</dd>
+     </dl>
+     <dl>
+        <dt>Internal</dt>
+        <dd>You can add inline CSS by using the ‘style’ attribute of the HTML element. This way is mostly used when we need to apply the style to one unique element.
+</dd>
+     </dl>
+     <dl>
+        <dd>External</dd>
+        <dt>External CSS involves creating a separate .css file that contains all the style rules. This external file is then linked to one or more HTML documents using the <link> element within the <head> section of the HTML.</dt>
+     </dl>
+     <h3>Justify-content allow you to do what ?</h3>
+     <p>The justify-content property allows you to align and distribute space between items along the main axis of a flex containercontrolling how they are positioned within that axis. It can be used to:     </p>
+    <ul>
+        <li>Flex-start</li>
+        <li>Flex-end</li>
+        <li>Center</li>
+        <li>Space-between</li>
+        <li>Space around</li>
+        <li>space evenly</li>
+    </ul>
+    <h3>Difference between absolute and relative poistioning ?</h3>
+    <table border="3" cellpadding="6px" cellspacing="6px">
+        <thead>
+            <tr>
+            <th>Sr.No</th>
+            <th>Property</th>
+            <th>Absolute</th>
+            <th>Relative</th></tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Position Reference</td>
+                <td>Positioned relative to the closest positioned ancestor or the document body if no ancestor is found.</td>
+                <td>Positioned relative to its normal location in the flow.</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Affects Other Elements</td>
+                <td>Yes, it is removed from the document flow, and other elements may shift.</td>
+                <td>No, it doesn’t affect the position of other elements.</td>
+    
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Scroll Behavior</td>
+                <td>Moves along with the page when scrolling</td>
+                <td>Moves along with the page when scrolling.</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Stacking Context</td>
+                <td>Creates a new stacking context based on the ancestor’s stacking order.</td>
+                <td>Can create a new stacking context if z-index is applied.</td>
+            </tr>
+        </tbody>
+    </table>
+    <h3>What is z-index in CSS ?</h3>
+    <p>The z-index property in CSS determines the stacking order of elements on a webpage (which element appears in front or behind others).</p>
+    <ul>
+        <li>Elements with a higher z-index value are displayed in front of those with lower values.</li>
+        <li>It only works on elements with a position other than static (relative, absolute, fixed, sticky).</li>
+        <li>By default, elements follow the HTML order if z-index is not set.</li>
+    </ul>
+    <h3>What is the Difference between padding and margin ?</h3>
+    <table border="3" cellpadding="6px" cellspacing="6px">
+        <thead>
+            <tr>
+                <th>Sr.No</th>
+                <th>Feature</th>
+                <th>Padding</th>
+                <th>Margin</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Space Location</td>
+                <td>The inner space of an element, inside the border</td>
+                <td>The outer space of an element, outside the border</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Background Color</td>
+                <td>Affected by the background color of the element</td>
+                <td>Not affected by the background color of the element</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Negative Values</td>
+                <td>Cannot be negative</td>
+                <td>Can be negative</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Auto Value</td>
+                <td>Cannot be set to auto</td>
+                <td>Can be set to auto</td>
+               
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Purpose</td>
+                <td>Creates space inside the element to control the content spacing</td>
+                <td>Creates space outside the element to move it relative to adjacent elements</td>
+            </tr>
+        </tbody>
+    </table>
+ 
+       
+           
+        
+
+   
+</body>
+</html>
